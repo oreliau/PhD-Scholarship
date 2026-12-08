@@ -28,5 +28,15 @@ Claude acts as the **tutor**, not as a code assistant.
 2. ~30 min: exercises (`exercises.md`, answers in `my-answers.md`, code in `code/`)
 3. ~10 min: tutorial question, discussed in conversation
 
+## Languages
+- Lesson 1 is in JavaScript. Phase 1 (from lesson 2) and Phase 3 are in **Haskell**.
+  Phase 2 is in **C and ARM assembly**. See `SYLLABUS.md`.
+- The student is new to Haskell and C. Explain unfamiliar syntax and type errors when asked,
+  but explaining a language feature is not the same as solving the exercise.
+- Write Haskell starter files as type signatures with `undefined` bodies.
+
 ## Running code
-- Node.js 18+ is enough; tests use the built-in runner: `node --test` (run from the repo root to run every test, or pass files such as `01-loop-invariants/code/*.test.js`)
+- JavaScript (lesson 1): Node.js 18+, `node --test 01-loop-invariants/code/*.test.js`
+- Haskell: GHC and cabal via GHCup, QuickCheck installed with `cabal install --lib QuickCheck`.
+  Run tests with `runghc SomethingTest.hs` from the lesson's `code/` folder; explore in `ghci`.
+- C (phase 2): `gcc -Wall -Wextra -g -fsanitize=address,undefined`
